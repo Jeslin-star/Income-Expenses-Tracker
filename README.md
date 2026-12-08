@@ -120,6 +120,9 @@ The repository includes screenshots of the implemented FinanceFlow application.
 ### Dashboard Overview 
 <img width="1900" height="922" alt="FinanceFlow - personal finance" src="https://github.com/user-attachments/assets/f9912877-a750-4631-89cd-8040f1158ed6" />
 
+### Financial Overview
+<img width="1896" height="925" alt="financial overview" src="https://github.com/user-attachments/assets/84129deb-62be-4f9e-af4a-e77ce5eac394" />
+
 These screenshots provide visual documentation of the user interface, dashboard layout and transaction management functionality.
 
 Refer to the **Screenshots** section or folder in the repository for visual references.
