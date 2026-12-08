@@ -117,6 +117,9 @@ Key characteristics:
 
 The repository includes screenshots of the implemented FinanceFlow application.
 
+### Dashboard Overview 
+<img width="1578" height="917" alt="Dashboard - Finance Flow" src="https://github.com/user-attachments/assets/2e69b9ad-9771-4096-99e8-f350230b008d" />
+
 These screenshots provide visual documentation of the user interface, dashboard layout and transaction management functionality.
 
 Refer to the **Screenshots** section or folder in the repository for visual references.
